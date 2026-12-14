@@ -1,35 +1,20 @@
 # Aanx Code — Bounties
 
-Etalase bounty Web3 & AI agent dari **Aanx Code**.
+The Web3 and AI agent bounty showcase from **Aanx Code**.
 
-Di sini kami mengikuti bounty membangun software, game, dan tool dengan bantuan
-AI coding agent: karya dibangun dalam sesi bersih khusus lomba, dikirim sebagai
-repo publik tersendiri, dan dinilai terbuka. Repo induk ini adalah daftar
-resminya — setiap entri punya repo sendiri, hasil dan hadiahnya dicatat di
-tabel di bawah.
+Here we enter bounties to build software, games, and tools with the help of AI coding agents: each entry is built in a clean, dedicated competition session, submitted as its own public repository, and judged in the open. This hub repository is the official index — every entry has its own repo, and its result and prize are recorded in the table below.
 
-> Catatan: karya bounty adalah karya sekali pakai untuk lomba. Produk dan
-> layanan utama Aanx Code tetap di tautan di bawah.
+> Note: bounty work is one-off work built for competitions. Aanx Code's main products and services live at the links below.
 
-## Daftar Entri Bounty
+## Bounty Entries
 
-| Bounty | Tanggal | Repo Entri | Hasil | Hadiah |
-|---|---|---|---|---|
-| _belum ada entri_ | — | — | — | — |
+| Bounty | Date | Entry Repo | Result | Prize |
+| --- | --- | --- | --- | --- |
+| Make the best fishing game (make.fun) — "Danau Emas" | 14 Dec 2026 | [bounty-fishing-game](https://github.com/a2nk/bounty-fishing-game) | Submitted and scored, result due 29 Dec 2026 | Pending |
 
-## Tentang Aanx Code
+## About Aanx Code
 
-Aanx Code mengerjakan website dan server sekaligus: website cepat, responsif,
-dan SEO friendly untuk usaha kecil, setup VPS dan panel (cPanel/Plesk/
-CyberPanel), WordPress, hardening keamanan server, serta bot WhatsApp resmi
-dan Telegram untuk toko dan UMKM — termasuk layanan Web3 yang aman
-(alert harga, wallet tracker read-only, bounty AI agent).
+Aanx Code builds websites and servers end to end: fast, responsive, SEO-friendly websites for businesses, VPS and panel setup (cPanel / Plesk / CyberPanel), WordPress, server security hardening, and official WhatsApp and Telegram bots for shops and small businesses — including safe, read-only Web3 tooling such as price alerts, wallet trackers, and AI agent bounties.
 
-- Profil & portofolio: https://aanx.is-a.dev/
-- Blog (English): https://aanx.is-a.dev/blog/
-- Toko digital: https://billingku.web.app/
-- Blog BillingKu: https://billingku.web.app/blog/
-
----
-
-Powered by Aanx Code
+- Profile and portfolio: https://aanx.is-a.dev
+- Store: https://billingku.web.app
