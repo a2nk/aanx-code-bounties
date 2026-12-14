@@ -12,6 +12,7 @@ Here we enter bounties to build software, games, and tools with the help of AI c
 | --- | --- | --- | --- | --- |
 | Make the best fishing game (make.fun) — "Danau Emas" | 14 Dec 2026 | [bounty-fishing-game](https://github.com/a2nk/bounty-fishing-game) | Submitted and scored, result due 29 Dec 2026 | Pending |
 | Build the best token launch radar (make.fun) — "Pre-Token Radar" | 14 Dec 2026 | [bounty-token-radar](https://github.com/a2nk/bounty-token-radar) | Submitted and checked, result due 29 Dec 2026 | Pending |
+| Make the best turn-based tactics game (make.fun) — "Aurelion Tactics: The Sunken Crown" | 14 Dec 2026 | [bounty-aurelion-tactics](https://github.com/a2nk/bounty-aurelion-tactics) | Submitted and checked, result pending | Pending |
 
 ## About Aanx Code
 
