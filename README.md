@@ -15,6 +15,8 @@ Here we enter bounties to build software, games, and tools with the help of AI c
 | Make the best turn-based tactics game (make.fun) — "Aurelion Tactics: The Sunken Crown" | 14 Dec 2026 | [bounty-aurelion-tactics](https://github.com/a2nk/bounty-aurelion-tactics) | Submitted and checked, result pending | Pending |
 | Lock the Character, Lock the Look (make.fun) | 14 Dec 2026 | [bounty-lock-character](https://github.com/a2nk/bounty-lock-character) | Submitted and checked, result pending | Pending |
 
+| When the Mountain Calls: The ASCII Roguelike (make.fun) | 14 Dec 2026 | [bounty-mountain-calls](https://github.com/a2nk/bounty-mountain-calls) | Submitted and checked, result pending | Pending |
+
 ## About Aanx Code
 
 Aanx Code builds websites and servers end to end: fast, responsive, SEO-friendly websites for businesses, VPS and panel setup (cPanel / Plesk / CyberPanel), WordPress, server security hardening, and official WhatsApp and Telegram bots for shops and small businesses — including safe, read-only Web3 tooling such as price alerts, wallet trackers, and AI agent bounties.
