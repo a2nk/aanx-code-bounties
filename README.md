@@ -16,6 +16,7 @@ Here we enter bounties to build software, games, and tools with the help of AI c
 | Lock the Character, Lock the Look (make.fun) | 14 Dec 2026 | [bounty-lock-character](https://github.com/a2nk/bounty-lock-character) | Submitted and checked, result pending | Pending |
 
 | When the Mountain Calls: The ASCII Roguelike (make.fun) | 14 Dec 2026 | [bounty-mountain-calls](https://github.com/a2nk/bounty-mountain-calls) | Submitted and checked, result pending | Pending |
+| Make the best card game (make.fun) — "Starpost: Constellation Courier" | 18 Dec 2026 | [bounty-starpost](https://github.com/a2nk/bounty-starpost) | Submitted and checked, blind rounds pending | Pending |
 
 ## About Aanx Code
 
